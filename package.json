@@ -1,0 +1,8 @@
+{
+  "name": "five-more-minutes-reindeer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "A wordless storybook picture drawn in code: Santa's reindeer sprawled asleep in the loaded sleigh, Santa hat pulled down over its eyes, harness half on."
+}
